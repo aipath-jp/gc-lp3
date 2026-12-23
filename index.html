@@ -6,195 +6,1834 @@
 <title>GOD-CLEANER・GOLD｜導入シミュレーター＆体験予約</title>
 <meta name="description" content="サロン向け足浴機器GOD-CLEANER・GOLD。回収期間の試算、施術の流れ、価格、サポートを公開。資料請求・体験予約受付中。">
 <meta property="og:title" content="GOD-CLEANER・GOLD｜導入シミュレーター＆体験予約">
+<meta property="og:description" content="サロン向け足浴機器GOD-CLEANER・GOLD。回収期間の試算、施術の流れ、価格、サポートを公開。資料請求・体験予約受付中。">
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://github.com/user-attachments/assets/79e61367-1d66-446b-9ea1-69fb77bc0b4e">
 <link rel="canonical" href="https://mindf.jp/">
 <link rel="icon" href="https://github.com/user-attachments/assets/79e61367-1d66-446b-9ea1-69fb77bc0b4e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3VFZ318GY2"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3VFZ318GY2');
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1533276538083018');fbq('track','PageView');</script>
 <script async src="https://www.rentracks.jp/js/itp/rt.track.js"></script>
 <style>
-:root{--bg:#fdf7f8;--paper:#fff;--tint:#f7eaee;--line:#ecd7de;--plum:#5d3242;--ink:#251d20;--muted:#6c5d63}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:16px/1.8 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-a{color:var(--plum)}
-img{display:block;width:100%}
-.stage{position:relative;min-height:max(540px,85vh);display:grid;place-items:center;overflow:hidden;background:#1e1318;text-align:center;color:#fff;padding:40px 20px}
-.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.5)}
-.stage>div{position:relative}
-h1{font-size:clamp(30px,6vw,52px);font-weight:400;line-height:1.4;margin:12px 0 24px}
-h1 span,h2 span{display:inline-block}
-.acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.pill{display:inline-block;padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--plum);background:var(--plum);color:#fff;text-align:center}
-.pill.w{background:#fff;color:var(--plum);border-color:#fff}
-.rail{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:safe center;gap:4px;overflow-x:auto;white-space:nowrap;padding:10px}
-.rail a{font-size:14px;text-decoration:none;padding:4px 12px}
-main{max-width:1080px;margin:auto;padding:0 20px}
-section{padding-top:72px;scroll-margin-top:40px}
-h2{font-size:clamp(23px,4vw,30px);color:var(--plum);font-weight:600;margin-bottom:20px;line-height:1.5}
-.box{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px}
-.two{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
-.two>*{min-width:0}
-.sw{display:flex;gap:8px;margin-bottom:24px}
-button{font:inherit;cursor:pointer;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--plum)}
-.sw button{flex:1;border-radius:12px;font-size:14px}
-button[aria-pressed=true]{background:var(--plum);color:#fff}
-label{display:block;margin-bottom:20px;font-size:15px}
-label b{float:right;font-size:20px;color:var(--plum)}
-input{width:100%;height:36px;accent-color:var(--plum)}
-.res{background:var(--tint);border-radius:16px;padding:20px}
-.big{font-size:52px;font-weight:700;color:var(--plum);line-height:1.2}
-dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
-dl div{background:var(--paper);border-radius:12px;padding:12px}
-dt,.s{font-size:13px;color:var(--muted)}
-dd{font-size:19px;font-weight:700;color:var(--plum)}
-#bars{display:flex;align-items:flex-end;gap:4px;height:120px;border-bottom:2px solid var(--plum)}
-#bars i{flex:1;background:#d5b4c0;border-radius:4px 4px 0 0}
-#bars i.on{background:var(--plum)}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:16px;overflow-x:auto}
-.shot{padding:0;overflow:hidden}
-.shot img{height:210px;object-fit:cover}
-.shot div{padding:18px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.three>div{background:var(--bg);border-radius:14px;padding:18px}
-.three img{height:150px;object-fit:contain;margin-bottom:12px}
-h3{font-size:17px;color:var(--plum);margin-bottom:6px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:700;padding:16px 0}
-summary::marker{color:var(--plum)}
-details p{background:var(--tint);border-radius:12px;padding:14px 16px;margin-bottom:16px}
-.media{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.media div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13px;line-height:1.6}
-.media b{display:block;color:var(--plum);font-size:15px}
-.spec{margin-bottom:16px}
-.spec strong{display:block;font-size:24px;color:var(--plum)}
-.spec ul{padding-left:1.3em;font-size:15px}
-iframe{width:100%;height:1763px;border:0;border-radius:12px;background:#fff}
-footer{text-align:center;padding:56px 20px 24px;font-size:14px}
-footer details{max-width:640px;margin:16px auto;text-align:left}
-.fix{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;justify-content:center;gap:10px;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
-.fix .pill{flex:1;max-width:280px;padding:10px 6px}
-.fix .o{background:#fff;color:var(--plum)}
-@media(max-width:820px){.two,.three{grid-template-columns:1fr}.media{grid-template-columns:1fr 1fr}.box{padding:18px}}
+:root{
+  --bg:#fbf8f7;
+  --bg-soft:#f5eeec;
+  --paper:#ffffff;
+  --plum:#522837;
+  --plum-deep:#2d141d;
+  --plum-mid:#6e3a4d;
+  --plum-soft:#f6eaee;
+  --gold:#b58e52;
+  --gold-light:#d8bc89;
+  --gold-soft:#faf4e8;
+  --ink:#22191c;
+  --muted:#68595e;
+  --line:#e9dce0;
+  --line-strong:#d9c4cb;
+  --line-green:#06c755;
+  --shadow-sm:0 4px 16px rgba(45,20,29,.05);
+  --shadow-md:0 14px 38px rgba(45,20,29,.08);
+  --shadow-lg:0 24px 60px rgba(45,20,29,.14);
+  --radius-sm:12px;
+  --radius-md:20px;
+  --radius-lg:28px;
+  --font-sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  --font-serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-en:"Cormorant Garamond",Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{
+  font-family:var(--font-sans);
+  font-size:15.5px;
+  line-height:1.85;
+  color:var(--ink);
+  background:var(--bg);
+  padding-bottom:calc(78px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:var(--plum);transition:color .25s var(--ease),opacity .25s var(--ease)}
+button{font:inherit;cursor:pointer}
+.ib{display:inline-block}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ===== Header ===== */
+.header{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:50;
+  transition:background .35s var(--ease),border-color .35s var(--ease),box-shadow .35s var(--ease),padding .35s var(--ease);
+  padding:16px 24px;
+  border-bottom:1px solid transparent;
+}
+.header.scrolled{
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border-bottom-color:var(--line);
+  box-shadow:0 4px 24px rgba(45,20,29,.06);
+  padding:10px 24px;
+}
+.header-inner{
+  max-width:1160px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+  color:#fff;
+  transition:color .3s var(--ease);
+  flex-shrink:0;
+}
+.header.scrolled .brand{color:var(--plum-deep)}
+.brand-mark{
+  width:34px;height:34px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--gold-light),var(--gold));
+  display:grid;place-items:center;
+  color:var(--plum-deep);
+  font-family:var(--font-en);
+  font-weight:600;
+  font-size:18px;
+  letter-spacing:.02em;
+  box-shadow:0 4px 14px rgba(181,142,82,.35);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-family:var(--font-en);font-size:18px;font-weight:600;letter-spacing:.08em}
+.brand-sub{font-size:10px;letter-spacing:.14em;opacity:.82}
+
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  position:relative;
+  font-size:13.5px;
+  font-weight:500;
+  text-decoration:none;
+  color:rgba(255,255,255,.88);
+  padding:8px 12px;
+  border-radius:99px;
+  transition:color .25s,background .25s;
+  white-space:nowrap;
+}
+.nav a::after{
+  content:"";
+  position:absolute;
+  left:14px;right:14px;bottom:3px;
+  height:1.5px;
+  background:var(--gold-light);
+  transform:scaleX(0);
+  transform-origin:center;
+  transition:transform .3s var(--ease);
+}
+.nav a:hover,.nav a.active{color:#fff}
+.nav a.active::after,.nav a:hover::after{transform:scaleX(1)}
+.header.scrolled .nav a{color:var(--muted)}
+.header.scrolled .nav a:hover,.header.scrolled .nav a.active{color:var(--plum)}
+.header.scrolled .nav a::after{background:var(--gold)}
+
+.header-cta{
+  display:flex;align-items:center;gap:10px;flex-shrink:0;
+}
+.header-tel{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;font-weight:600;
+  color:rgba(255,255,255,.92);
+  text-decoration:none;
+  padding:7px 12px;
+  border-radius:99px;
+  border:1px solid rgba(255,255,255,.26);
+  transition:all .25s var(--ease);
+}
+.header-tel:hover{background:rgba(255,255,255,.12)}
+.header.scrolled .header-tel{color:var(--plum);border-color:var(--line-strong)}
+.header.scrolled .header-tel:hover{background:var(--plum-soft)}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 28px;
+  border-radius:99px;
+  font-weight:600;
+  font-size:14.5px;
+  letter-spacing:.03em;
+  text-decoration:none;
+  border:1px solid transparent;
+  transition:transform .28s var(--ease),box-shadow .28s var(--ease),background .28s var(--ease),border-color .28s var(--ease),color .28s var(--ease);
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-gold{
+  background:linear-gradient(135deg,#caa466 0%,#a87f42 100%);
+  color:#fff;
+  box-shadow:0 10px 28px rgba(181,142,82,.38);
+}
+.btn-gold:hover{box-shadow:0 14px 34px rgba(181,142,82,.5);color:#fff}
+.btn-plum{
+  background:linear-gradient(135deg,var(--plum-mid) 0%,var(--plum) 100%);
+  color:#fff;
+  box-shadow:0 10px 26px rgba(82,40,55,.28);
+}
+.btn-plum:hover{box-shadow:0 14px 32px rgba(82,40,55,.38);color:#fff}
+.btn-glass{
+  background:rgba(255,255,255,.12);
+  color:#fff;
+  border-color:rgba(255,255,255,.42);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.btn-glass:hover{background:rgba(255,255,255,.22);color:#fff;border-color:#fff}
+.btn-outline{
+  background:#fff;
+  color:var(--plum);
+  border-color:var(--line-strong);
+}
+.btn-outline:hover{border-color:var(--plum);background:var(--plum-soft)}
+.btn-sm{padding:9px 18px;font-size:13px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  min-height:max(660px,94vh);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  overflow:hidden;
+  background:var(--plum-deep);
+  color:#fff;
+  padding:120px 24px 0;
+}
+.hero-video{
+  position:absolute;inset:0;
+  width:100%;height:100%;
+  object-fit:cover;
+  filter:brightness(.78) saturate(1) contrast(1.05);
+  transform:scale(.92); /* 小さくするほど引きになる */
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent),linear-gradient(180deg,transparent,#000 8%,#000 92%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-composite:intersect;
+}
+@media(max-width:720px){
+  .hero-video{top:10%;bottom:auto;height:70%}
+}
+@keyframes heroZoom{
+  from{transform:scale(1.03)}
+  to{transform:scale(1.1)}
+}
+.hero::before{
+  content:"";
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 65% 48% at 50% 45%,rgba(20,8,13,.4) 0%,rgba(20,8,13,.28) 55%,transparent 100%),
+    linear-gradient(180deg,rgba(30,13,20,.55) 0%,rgba(45,20,29,.2) 25%,rgba(45,20,29,.2) 65%,rgba(28,11,18,.85) 100%);
+  z-index:1;
+}
+.hero-content{
+  position:relative;z-index:2;
+  max-width:960px;
+  margin:auto;
+  text-align:center;
+  padding:20px 0 48px;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:7px 18px;
+  border-radius:99px;
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(216,188,137,.45);
+  backdrop-filter:blur(10px);
+  font-size:12.5px;
+  letter-spacing:.12em;
+  color:var(--gold-light);
+  margin-bottom:24px;
+  animation:fadeUp .8s var(--ease) both;
+}
+.hero-badge-dot{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--gold-light);
+  box-shadow:0 0 0 4px rgba(216,188,137,.22);
+  animation:pulseDot 2.2s infinite;
+}
+@keyframes pulseDot{
+  0%,100%{box-shadow:0 0 0 3px rgba(216,188,137,.22)}
+  50%{box-shadow:0 0 0 7px rgba(216,188,137,.05)}
+}
+.hero h1{
+  font-family:var(--font-serif);
+  font-size:clamp(32px,5.6vw,60px);
+  font-weight:600;
+  line-height:1.38;
+  letter-spacing:.04em;
+  margin-bottom:22px;
+  text-shadow:0 12px 36px rgba(0,0,0,.35);
+  animation:fadeUp .9s var(--ease) .12s both;
+}
+.hero h1 .accent{
+  background:linear-gradient(120deg,#fff3db 0%,#e2c38a 45%,#fff0d2 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  text-shadow:none; /* 影が透明な文字に透けて濁るのを防ぐ */
+  filter:drop-shadow(0 2px 8px rgba(0,0,0,.6));
+}
+.hero-lead{text-shadow:0 1px 10px rgba(0,0,0,.75)}
+.hero-lead{
+  max-width:640px;
+  margin:0 auto 36px;
+  font-size:clamp(14.5px,1.8vw,17px);
+  line-height:1.9;
+  color:rgba(255,255,255,.86);
+  animation:fadeUp .9s var(--ease) .22s both;
+}
+.hero-acts{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:14px;
+  animation:fadeUp .9s var(--ease) .32s both;
+}
+.hero-acts .btn{min-width:236px;padding:16px 30px;font-size:15px}
+
+/* Hero Metrics Strip */
+.hero-metrics{
+  position:relative;z-index:2;
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(255,255,255,.15);
+  background:rgba(24,10,16,.42);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-radius:20px 20px 0 0;
+  animation:fadeUp 1s var(--ease) .42s both;
+}
+.metric{
+  padding:22px 16px;
+  text-align:center;
+  position:relative;
+}
+.metric+.metric::before{
+  content:"";
+  position:absolute;left:0;top:24%;bottom:24%;
+  width:1px;background:rgba(255,255,255,.14);
+}
+.metric-val{
+  font-family:var(--font-serif);
+  font-size:clamp(22px,2.8vw,30px);
+  font-weight:700;
+  color:var(--gold-light);
+  line-height:1.25;
+}
+.metric-val small{font-size:.55em;font-weight:500;margin-left:2px;color:#fff}
+.metric-label{font-size:12px;color:rgba(255,255,255,.76);margin-top:4px;letter-spacing:.04em}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(22px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ===== Layout & Typography ===== */
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+.section{padding:96px 0;position:relative;scroll-margin-top:72px}
+.section-tint{background:linear-gradient(180deg,var(--bg-soft) 0%,var(--bg) 100%)}
+.section-head{text-align:center;max-width:740px;margin:0 auto 52px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--font-en);
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:10px;
+}
+.eyebrow::before,.eyebrow::after{
+  content:"";width:24px;height:1px;background:var(--gold-light);
+}
+.section-title{
+  font-family:var(--font-serif);
+  font-size:clamp(25px,3.6vw,36px);
+  font-weight:600;
+  color:var(--plum-deep);
+  line-height:1.45;
+  letter-spacing:.03em;
+}
+.section-desc{
+  margin-top:14px;
+  font-size:15px;
+  color:var(--muted);
+  line-height:1.85;
+}
+
+/* Scroll Reveal */
+.reveal{
+  opacity:0;
+  transform:translateY(26px);
+  transition:opacity .75s var(--ease),transform .75s var(--ease);
+}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.08s}
+.reveal-d2{transition-delay:.16s}
+.reveal-d3{transition-delay:.24s}
+
+/* ===== Value / 3 Challenges ===== */
+.value-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.value-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:32px 28px;
+  position:relative;
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);
+}
+.value-card::before{
+  content:"";
+  position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--plum),var(--gold-light));
+  opacity:.7;
+  transition:opacity .3s;
+}
+.value-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--gold-light);
+}
+.value-card:hover::before{opacity:1}
+.value-top{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;
+}
+.value-icon{
+  width:48px;height:48px;border-radius:14px;
+  background:linear-gradient(135deg,var(--plum-soft),var(--gold-soft));
+  color:var(--plum);
+  display:grid;place-items:center;
+}
+.value-num{
+  font-family:var(--font-en);
+  font-size:32px;
+  font-weight:600;
+  line-height:1;
+  color:rgba(181,142,82,.35);
+}
+.value-tag{
+  display:inline-block;
+  font-size:11.5px;font-weight:600;
+  color:var(--gold);
+  background:var(--gold-soft);
+  padding:3px 10px;border-radius:99px;
+  margin-bottom:10px;
+}
+.value-card h3{
+  font-family:var(--font-serif);
+  font-size:19.5px;
+  font-weight:600;
+  color:var(--plum-deep);
+  margin-bottom:10px;
+  line-height:1.45;
+}
+.value-card p{font-size:14.5px;color:var(--muted)}
+
+/* ===== Simulator ===== */
+.sim-wrap{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-lg);
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:1.04fr .96fr;
+}
+.sim-controls{padding:38px 36px}
+.sim-block-label{
+  font-size:12px;font-weight:700;letter-spacing:.1em;
+  color:var(--gold);text-transform:uppercase;
+  margin-bottom:10px;
+}
+.plan-switch{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  background:var(--bg-soft);
+  padding:6px;border-radius:16px;
+  margin-bottom:26px;
+}
+.plan-switch button{
+  border:0;border-radius:12px;
+  background:transparent;
+  color:var(--muted);
+  padding:12px 10px;
+  text-align:center;
+  transition:all .28s var(--ease);
+}
+.plan-switch button strong{display:block;font-size:14.5px;color:var(--ink)}
+.plan-switch button span{display:block;font-size:12.5px;margin-top:2px}
+.plan-switch button[aria-pressed="true"]{
+  background:var(--plum);
+  color:rgba(255,255,255,.85);
+  box-shadow:0 6px 18px rgba(82,40,55,.28);
+}
+.plan-switch button[aria-pressed="true"] strong{color:#fff}
+
+.presets{
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px;
+  margin-bottom:26px;
+}
+.presets-label{font-size:12px;color:var(--muted);margin-right:2px}
+.preset-btn{
+  padding:5px 12px;border-radius:99px;
+  border:1px solid var(--line-strong);
+  background:#fff;color:var(--plum);
+  font-size:12px;font-weight:500;
+  transition:all .2s var(--ease);
+}
+.preset-btn:hover,.preset-btn.active{
+  background:var(--plum-soft);
+  border-color:var(--plum);
+  font-weight:600;
+}
+
+.slider-field{margin-bottom:24px}
+.slider-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  margin-bottom:10px;
+}
+.slider-head label{font-size:14.5px;font-weight:600;color:var(--ink)}
+.slider-val{
+  font-family:var(--font-serif);
+  font-size:23px;font-weight:700;color:var(--plum);
+  font-variant-numeric:tabular-nums;
+}
+.range-input{
+  -webkit-appearance:none;appearance:none;
+  width:100%;height:8px;border-radius:99px;
+  background:linear-gradient(90deg,var(--plum) 0%,var(--plum) var(--pct,50%),#eadde1 var(--pct,50%),#eadde1 100%);
+  outline:none;cursor:pointer;
+}
+.range-input::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;
+  width:24px;height:24px;border-radius:50%;
+  background:#fff;
+  border:3px solid var(--plum);
+  box-shadow:0 3px 12px rgba(45,20,29,.22);
+  transition:transform .2s var(--ease),border-color .2s;
+}
+.range-input::-webkit-slider-thumb:hover{transform:scale(1.12);border-color:var(--gold)}
+.range-input::-moz-range-thumb{
+  width:24px;height:24px;border-radius:50%;
+  background:#fff;border:3px solid var(--plum);
+  box-shadow:0 3px 12px rgba(45,20,29,.22);
+}
+.range-scale{
+  display:flex;justify-content:space-between;
+  font-size:11.5px;color:var(--muted);margin-top:6px;
+}
+.note-text{font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* Simulator Result Panel */
+.sim-result{
+  background:linear-gradient(155deg,#3e1c29 0%,#261018 100%);
+  color:#fff;
+  padding:38px 34px;
+  display:flex;flex-direction:column;justify-content:space-between;
+  position:relative;
+  overflow:hidden;
+}
+.sim-result::before{
+  content:"";
+  position:absolute;top:-80px;right:-80px;
+  width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(216,188,137,.2),transparent 70%);
+  pointer-events:none;
+}
+.res-hero{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:12px;
+  padding-bottom:20px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.res-eyebrow{font-size:12.5px;color:rgba(255,255,255,.72);letter-spacing:.06em}
+.res-big{
+  font-family:var(--font-serif);
+  font-size:clamp(40px,4.8vw,54px);
+  font-weight:700;
+  line-height:1.15;
+  color:var(--gold-light);
+  font-variant-numeric:tabular-nums;
+  margin-top:4px;
+}
+.res-status{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:6px 12px;border-radius:99px;
+  font-size:12px;font-weight:600;
+  background:rgba(216,188,137,.16);
+  color:var(--gold-light);
+  border:1px solid rgba(216,188,137,.35);
+  white-space:nowrap;
+}
+
+.kpi-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;
+  margin:22px 0;
+}
+.kpi-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:14px;
+  padding:14px 16px;
+}
+.kpi-card dt{font-size:11.5px;color:rgba(255,255,255,.7);line-height:1.45}
+.kpi-card dd{
+  font-family:var(--font-serif);
+  font-size:21px;font-weight:700;color:#fff;
+  margin-top:4px;font-variant-numeric:tabular-nums;
+}
+.kpi-card.highlight dd{color:var(--gold-light)}
+
+.chart-box{
+  background:rgba(0,0,0,.22);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:16px;
+  padding:16px 16px 12px;
+}
+.chart-header{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  font-size:12px;color:rgba(255,255,255,.78);
+  margin-bottom:14px;
+}
+.chart-legend{display:flex;align-items:center;gap:12px;font-size:11px}
+.legend-item{display:inline-flex;align-items:center;gap:5px}
+.legend-dot{width:8px;height:8px;border-radius:2px}
+.legend-dot.pre{background:rgba(255,255,255,.32)}
+.legend-dot.post{background:linear-gradient(180deg,var(--gold-light),var(--gold))}
+
+.chart-stage{
+  position:relative;
+  height:142px;
+  padding-top:18px;
+}
+.bep-line{
+  position:absolute;left:0;right:0;
+  border-top:1.5px dashed rgba(216,188,137,.75);
+  z-index:2;
+  pointer-events:none;
+  transition:bottom .35s var(--ease);
+}
+.bep-tag{
+  position:absolute;right:0;top:-20px;
+  font-size:10.5px;font-weight:600;
+  color:var(--gold-light);
+  background:rgba(38,16,24,.9);
+  padding:1px 7px;border-radius:4px;
+  white-space:nowrap;
+}
+.bars{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:repeat(12,1fr);gap:5px;
+  height:100%;align-items:end;
+  border-bottom:1px solid rgba(255,255,255,.22);
+}
+.bar-col{
+  height:100%;
+  display:flex;flex-direction:column;justify-content:flex-end;align-items:center;
+  position:relative;
+}
+.bar-fill{
+  width:100%;
+  border-radius:5px 5px 0 0;
+  background:rgba(255,255,255,.28);
+  transition:height .38s var(--ease),background .3s;
+  min-height:4px;
+  position:relative;
+}
+.bar-fill.on{
+  background:linear-gradient(180deg,#e4c78d 0%,#b58e52 100%);
+  box-shadow:0 0 14px rgba(216,188,137,.25);
+}
+.bar-fill:hover{filter:brightness(1.16)}
+.bar-tip{
+  position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);
+  background:#fff;color:var(--plum-deep);
+  font-size:10.5px;font-weight:700;
+  padding:3px 7px;border-radius:6px;
+  white-space:nowrap;
+  opacity:0;pointer-events:none;
+  transition:opacity .18s;
+  box-shadow:0 4px 12px rgba(0,0,0,.28);
+  z-index:5;
+}
+.bar-col:hover .bar-tip{opacity:1}
+.chart-months{
+  display:grid;grid-template-columns:repeat(12,1fr);gap:5px;
+  margin-top:6px;text-align:center;
+  font-size:10px;color:rgba(255,255,255,.6);
+}
+.sim-result .note-text{color:rgba(255,255,255,.58);margin-top:14px;font-size:11.5px}
+
+/* ===== Scenes ===== */
+.scenes-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.scene-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;
+  transition:transform .38s var(--ease),box-shadow .38s var(--ease),border-color .38s;
+}
+.scene-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--gold-light);
+}
+.scene-media{
+  position:relative;
+  aspect-ratio:16/10;
+  overflow:hidden;
+  background:var(--plum-deep);
+}
+.scene-media img{
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .7s var(--ease);
+}
+.scene-card:hover .scene-media img{transform:scale(1.06)}
+.scene-case{
+  position:absolute;top:14px;left:14px;
+  padding:4px 12px;border-radius:99px;
+  background:rgba(38,16,24,.78);
+  backdrop-filter:blur(8px);
+  color:var(--gold-light);
+  font-family:var(--font-en);
+  font-size:12px;font-weight:600;letter-spacing:.12em;
+}
+.scene-body{padding:24px 24px 28px;flex:1;display:flex;flex-direction:column}
+.scene-pill{
+  align-self:flex-start;
+  font-size:11.5px;font-weight:600;
+  color:var(--plum);background:var(--plum-soft);
+  padding:3px 10px;border-radius:99px;
+  margin-bottom:10px;
+}
+.scene-body h3{
+  font-family:var(--font-serif);
+  font-size:20px;font-weight:600;color:var(--plum-deep);
+  margin-bottom:8px;
+}
+.scene-body p{font-size:14.5px;color:var(--muted)}
+
+/* ===== Flow / Timeline ===== */
+.flow-box{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:40px 36px;
+  box-shadow:var(--shadow-sm);
+}
+.flow-steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+  position:relative;
+}
+.flow-steps::before{
+  content:"";
+  position:absolute;top:34px;left:14%;right:14%;
+  height:2px;
+  background:linear-gradient(90deg,var(--line),var(--gold-light),var(--line));
+  z-index:0;
+}
+.flow-step{
+  position:relative;z-index:1;
+  text-align:center;
+  padding:0 8px;
+}
+.step-circle{
+  width:68px;height:68px;
+  margin:0 auto 18px;
+  border-radius:50%;
+  background:#fff;
+  border:2px solid var(--gold-light);
+  box-shadow:0 8px 22px rgba(181,142,82,.16);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.step-circle span{
+  font-family:var(--font-en);
+  font-size:11px;letter-spacing:.12em;color:var(--gold);font-weight:600;line-height:1;
+}
+.step-circle strong{
+  font-family:var(--font-serif);
+  font-size:22px;color:var(--plum-deep);line-height:1.15;
+}
+.flow-step.is-main .step-circle{
+  background:linear-gradient(135deg,var(--plum),var(--plum-deep));
+  border-color:var(--gold);
+}
+.flow-step.is-main .step-circle span{color:var(--gold-light)}
+.flow-step.is-main .step-circle strong{color:#fff}
+.step-time{
+  display:inline-block;
+  font-size:12px;font-weight:700;
+  color:var(--plum);background:var(--plum-soft);
+  padding:3px 12px;border-radius:99px;
+  margin-bottom:10px;
+}
+.flow-step.is-main .step-time{background:var(--gold-soft);color:#8f6930}
+.flow-step h3{
+  font-family:var(--font-serif);
+  font-size:19px;color:var(--plum-deep);margin-bottom:8px;
+}
+.flow-step p{font-size:14px;color:var(--muted);text-align:left}
+
+.time-bar-wrap{
+  margin-top:34px;
+  padding-top:26px;
+  border-top:1px solid var(--line);
+}
+.time-bar-head{
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;
+  font-size:13px;color:var(--muted);margin-bottom:10px;
+}
+.time-bar-head strong{color:var(--plum)}
+.time-bar{
+  display:flex;height:34px;border-radius:10px;overflow:hidden;
+  font-size:12px;font-weight:600;
+}
+.tb-prep{width:14%;background:#e4d3d9;color:var(--plum-deep);display:grid;place-items:center}
+.tb-bath{width:70%;background:linear-gradient(90deg,var(--plum),var(--plum-mid));color:#fff;display:grid;place-items:center;letter-spacing:.03em}
+.tb-clean{width:16%;background:#e4d3d9;color:var(--plum-deep);display:grid;place-items:center}
+
+/* ===== Support ===== */
+.support-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.support-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:24px;
+  box-shadow:var(--shadow-sm);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s;
+}
+.support-card:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow-md);
+  border-color:var(--gold-light);
+}
+.support-stage{
+  height:184px;
+  background:linear-gradient(180deg,#fcf9fa 0%,#f5eef0 100%);
+  border-radius:14px;
+  padding:16px;
+  display:grid;place-items:center;
+  margin-bottom:20px;
+}
+.support-stage img{
+  max-height:152px;width:auto;max-width:100%;
+  object-fit:contain;
+  transition:transform .45s var(--ease);
+}
+.support-card:hover .support-stage img{transform:scale(1.04)}
+.support-card h3{
+  font-family:var(--font-serif);
+  font-size:19px;color:var(--plum-deep);margin-bottom:8px;
+}
+.support-card p{font-size:14.5px;color:var(--muted)}
+
+/* ===== Media ===== */
+.media-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+.media-item{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:20px 18px;
+  position:relative;
+  transition:border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.media-item:hover{
+  border-color:var(--gold-light);
+  transform:translateY(-3px);
+  box-shadow:var(--shadow-sm);
+}
+.media-station{
+  font-size:11.5px;font-weight:700;letter-spacing:.08em;
+  color:var(--gold);margin-bottom:6px;
+  display:flex;align-items:center;gap:6px;
+}
+.media-station::before{
+  content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);
+}
+.media-prog{
+  font-family:var(--font-serif);
+  font-size:15.5px;font-weight:600;color:var(--plum-deep);line-height:1.45;
+}
+.media-note{text-align:center;margin-top:18px;font-size:12.5px;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq-list{
+  max-width:860px;
+  margin:0 auto;
+  display:flex;flex-direction:column;gap:12px;
+}
+.faq-item{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:16px;
+  overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq-item[open]{
+  border-color:var(--gold-light);
+  box-shadow:var(--shadow-sm);
+}
+.faq-item summary{
+  list-style:none;
+  cursor:pointer;
+  padding:20px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  font-weight:600;font-size:15.5px;color:var(--plum-deep);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-q{display:flex;align-items:center;gap:12px}
+.faq-badge{
+  flex-shrink:0;
+  width:28px;height:28px;border-radius:50%;
+  background:var(--plum-soft);color:var(--plum);
+  font-family:var(--font-en);font-weight:600;font-size:15px;
+  display:grid;place-items:center;
+}
+.faq-plus{
+  flex-shrink:0;
+  width:28px;height:28px;border-radius:50%;
+  border:1px solid var(--line-strong);
+  position:relative;
+  transition:background .25s,border-color .25s,transform .3s var(--ease);
+}
+.faq-plus::before,.faq-plus::after{
+  content:"";position:absolute;top:50%;left:50%;
+  background:var(--plum);border-radius:2px;
+  transition:transform .3s var(--ease),opacity .25s;
+}
+.faq-plus::before{width:12px;height:1.8px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:1.8px;height:12px;transform:translate(-50%,-50%)}
+.faq-item[open] .faq-plus{background:var(--plum);border-color:var(--plum)}
+.faq-item[open] .faq-plus::before{background:#fff}
+.faq-item[open] .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-body{
+  padding:0 24px 22px 64px;
+  font-size:14.5px;color:var(--muted);line-height:1.85;
+}
+.faq-notice{
+  display:inline-block;
+  font-size:11px;font-weight:700;letter-spacing:.06em;
+  color:#8f6930;background:var(--gold-soft);
+  padding:2px 9px;border-radius:99px;margin-bottom:8px;
+}
+
+/* ===== Pricing & Reserve ===== */
+.reserve-grid{
+  display:grid;
+  grid-template-columns:.92fr 1.08fr;
+  gap:28px;
+  align-items:start;
+}
+.product-showcase{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:22px;
+  margin-bottom:18px;
+  display:flex;align-items:center;gap:18px;
+  box-shadow:var(--shadow-sm);
+}
+.product-thumb{
+  width:96px;height:96px;flex-shrink:0;
+  border-radius:14px;
+  background:var(--bg-soft);
+  padding:8px;
+  display:grid;place-items:center;
+  overflow:hidden;
+}
+.product-thumb img{width:100%;height:100%;object-fit:contain}
+.product-meta h3{
+  font-family:var(--font-en);
+  font-size:19px;font-weight:600;letter-spacing:.06em;color:var(--plum-deep);
+}
+.product-meta p{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.65}
+
+.price-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-md);
+  padding:28px 26px;
+  margin-bottom:18px;
+  box-shadow:var(--shadow-sm);
+  position:relative;
+}
+.price-card.featured{
+  border:1.5px solid var(--gold);
+  box-shadow:0 16px 40px rgba(181,142,82,.14);
+}
+.price-ribbon{
+  position:absolute;top:-12px;right:22px;
+  background:linear-gradient(135deg,#caa466,#a87f42);
+  color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.06em;
+  padding:4px 14px;border-radius:99px;
+  box-shadow:0 4px 12px rgba(181,142,82,.35);
+}
+.price-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.price-card h3{font-family:var(--font-serif);font-size:21px;color:var(--plum-deep)}
+.price-amount{
+  font-family:var(--font-serif);
+  font-size:32px;font-weight:700;color:var(--plum);line-height:1.2;
+  margin:10px 0 4px;
+}
+.price-amount small{font-size:14px;font-weight:500;color:var(--muted);margin-left:6px}
+.price-list{
+  list-style:none;
+  margin:16px 0 12px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+  display:flex;flex-direction:column;gap:8px;
+}
+.price-list li{
+  display:flex;align-items:center;gap:10px;
+  font-size:14.5px;color:var(--ink);
+}
+.price-list li::before{
+  content:"";width:16px;height:16px;flex-shrink:0;border-radius:50%;
+  background:var(--plum-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23522837' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5'/%3E%3C/svg%3E") center/11px no-repeat;
+}
+
+.contact-card{
+  background:linear-gradient(135deg,var(--plum-deep),var(--plum));
+  color:#fff;
+  border-radius:var(--radius-md);
+  padding:26px;
+}
+.contact-card h4{font-family:var(--font-serif);font-size:17px;margin-bottom:14px;color:var(--gold-light)}
+.contact-actions{display:flex;flex-direction:column;gap:10px}
+.contact-tel{
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:14px 18px;
+  color:#fff;text-decoration:none;
+  transition:background .25s;
+}
+.contact-tel:hover{background:rgba(255,255,255,.18);color:#fff}
+.contact-tel strong{font-family:var(--font-serif);font-size:21px;letter-spacing:.04em}
+.contact-tel span{font-size:12px;opacity:.8}
+.btn-line{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--line-green);color:#fff;
+  border-radius:14px;padding:14px 18px;
+  font-weight:700;font-size:14.5px;text-decoration:none;
+  box-shadow:0 8px 20px rgba(6,199,85,.28);
+  transition:transform .25s var(--ease),filter .25s;
+}
+.btn-line:hover{transform:translateY(-2px);filter:brightness(1.04);color:#fff}
+
+.form-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:28px;
+  box-shadow:var(--shadow-md);
+}
+.form-top{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  margin-bottom:18px;padding-bottom:16px;
+  border-bottom:1px solid var(--line);
+}
+.form-top h3{font-family:var(--font-serif);font-size:20px;color:var(--plum-deep)}
+.form-ext{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:13px;font-weight:600;color:var(--plum);
+  text-decoration:none;
+  padding:6px 12px;border-radius:99px;
+  background:var(--plum-soft);
+}
+.form-ext:hover{background:#ecd7de}
+.form-frame{
+  width:100%;height:1763px;
+  border:0;border-radius:14px;background:#fff;
+}
+
+/* ===== Footer ===== */
+.footer{
+  background:var(--plum-deep);
+  color:rgba(255,255,255,.78);
+  padding:56px 24px 36px;
+  text-align:center;
+  font-size:13.5px;
+}
+.footer-brand{
+  font-family:var(--font-en);
+  font-size:22px;letter-spacing:.12em;color:var(--gold-light);
+  margin-bottom:10px;
+}
+.footer a{color:#fff;text-underline-offset:4px}
+.footer-privacy{
+  max-width:720px;margin:22px auto;text-align:left;
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:14px;background:rgba(255,255,255,.04);
+}
+.footer-privacy summary{
+  padding:13px 18px;cursor:pointer;font-weight:600;color:#fff;
+}
+.footer-privacy p{
+  padding:0 18px 16px;font-size:13px;line-height:1.8;color:rgba(255,255,255,.75);
+}
+.copyright{font-size:12px;color:rgba(255,255,255,.52);margin-top:16px}
+
+/* ===== Floating Bottom Bar ===== */
+.fix-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:45;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+  box-shadow:0 -8px 28px rgba(45,20,29,.08);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  transform:translateY(0);
+  transition:transform .35s var(--ease);
+}
+.fix-bar-inner{
+  max-width:760px;margin:0 auto;
+  display:flex;align-items:center;justify-content:center;gap:12px;
+}
+.fix-bar .btn{flex:1;padding:12px 16px;font-size:14px}
+
+/* ===== Responsive ===== */
+@media(max-width:980px){
+  .nav,.header-tel{display:none}
+  .sim-wrap,.reserve-grid{grid-template-columns:1fr}
+  .value-grid,.scenes-grid,.support-grid{grid-template-columns:1fr 1fr}
+  .media-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+  .header{padding:12px 16px}
+  .header.scrolled{padding:9px 16px}
+  .hero{padding:98px 16px 0;min-height:max(600px,88vh)}
+  .hero-metrics{grid-template-columns:1fr 1fr;border-radius:16px 16px 0 0}
+  .metric:nth-child(3)::before{display:none}
+  .metric:nth-child(1),.metric:nth-child(2){border-bottom:1px solid rgba(255,255,255,.12)}
+  .section{padding:68px 0}
+  .container{padding:0 16px}
+  .value-grid,.scenes-grid,.support-grid,.flow-steps{grid-template-columns:1fr}
+  .flow-steps::before{display:none}
+  .sim-controls,.sim-result,.flow-box,.form-card{padding:24px 18px}
+  .kpi-grid{gap:10px}
+  .kpi-card dd{font-size:18px}
+  .faq-body{padding:0 18px 18px 18px}
+  .faq-item summary{padding:16px 18px;font-size:14.5px}
+  .time-bar{font-size:10.5px}
+  .product-showcase{flex-direction:column;text-align:center}
+  .fix-bar .btn{font-size:13px;padding:11px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-video,.hero-badge,.hero h1,.hero-lead,.hero-acts,.hero-metrics,.hero-badge-dot{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
 </style>
 </head>
 <body>
-<div class="stage">
-  <video autoplay muted loop playsinline src="https://github.com/user-attachments/assets/7827a51b-eb60-42f2-8a1e-a0a2d673c4c6"></video>
-  <div>
-    <p>GOD-CLEANER・GOLD｜導入実績4,500台</p>
-    <h1><span>30分の足湯を、</span><span>サロンの新しい</span><span>利益装置に。</span></h1>
-    <div class="acts"><a class="pill w" href="#sim">回収期間を試算する</a><a class="pill" href="#reserve">体験・資料を申し込む</a></div>
+
+<header class="header" id="header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="GOD-CLEANER・GOLD トップへ">
+      <span class="brand-mark">G</span>
+      <span class="brand-text">
+        <span class="brand-name">GOD-CLEANER・GOLD</span>
+        <span class="brand-sub">SALON FOOTCARE SYSTEM</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="ページ内ナビゲーション">
+      <a href="#value">導入メリット</a>
+      <a href="#sim">収支試算</a>
+      <a href="#scenes">活用例</a>
+      <a href="#flow">施術の流れ</a>
+      <a href="#support">サポート</a>
+      <a href="#faq">FAQ</a>
+      <a href="#reserve">価格・申込</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-tel" href="tel:0120-977-801">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0120-977-801
+      </a>
+      <a class="btn btn-gold btn-sm" href="#reserve" data-cta="header_apply">資料請求・体験予約</a>
+    </div>
   </div>
-</div>
-<nav class="rail"><a href="#sim">収支試算</a><a href="#scenes">活用例</a><a href="#info">手順・FAQ</a><a href="#support">サポート</a><a href="#reserve">価格・申込</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline src="https://github.com/user-attachments/assets/7827a51b-eb60-42f2-8a1e-a0a2d673c4c6"></video>
+  <div class="hero-content">
+    <p class="hero-badge"><span class="hero-badge-dot"></span>GOD-CLEANER・GOLD ｜ 導入実績 4,500台</p>
+    <h1><span class="ib">30分の足湯を、</span><br><span class="ib">サロンの新しい</span><span class="ib accent">利益装置</span><span class="ib">に。</span></h1>
+    <p class="hero-lead">手技不要・省スペースで始められるサロン向け足浴機器。<br>体験が目に見える新メニューで、客単価アップと自然なリピート導線を構築します。</p>
+    <div class="hero-acts">
+      <a class="btn btn-gold" href="#reserve" data-cta="hero_apply">
+        体験・資料を申し込む
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      
+    </div>
+  </div>
+
+  <div class="hero-metrics" aria-label="主な実績と特徴">
+    <div class="metric">
+      <div class="metric-val"><span data-count="4500">4,500</span><small>台</small></div>
+      <div class="metric-label">累計導入実績</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">30<small>分</small></div>
+      <div class="metric-label">手技不要の足浴メニュー</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">1〜1.5<small>帖</small></div>
+      <div class="metric-label">100V電源で省スペース設置</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">1<small>年間</small></div>
+      <div class="metric-label">メーカー無償修理保証</div>
+    </div>
+  </div>
+</section>
 
 <main>
-<section id="sim">
-  <h2><span>何か月で回収できるか、</span><span>貴店の数字で試算</span></h2>
-  <div class="box two">
-    <div>
-      <div class="sw"><button type="button" aria-pressed="true" data-cost="642400">サロン仕様<br>642,400円</button><button type="button" aria-pressed="false" data-cost="602800">個人仕様<br>602,800円</button></div>
-      <label>1回の施術単価 <b id="vPrice"></b><input id="price" type="range" min="3000" max="5500" step="100" value="4000"></label>
-      <label>1回の原価 <b id="vCost"></b><input id="cost" type="range" min="350" max="800" step="10" value="500"></label>
-      <label>月の施術回数 <b id="vCount"></b><input id="count" type="range" min="10" max="120" step="5" value="40"></label>
-      <p class="s">原価には電極・塩・水道光熱費・人件費を含めて設定してください。価格は税込です。</p>
+  <!-- 3つの経営課題 -->
+  <section class="section" id="value">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Business Value</div>
+        <h2 class="section-title"><span class="ib">サロン経営の3つの課題を、</span><span class="ib">足浴メニューで解決</span></h2>
+        <p class="section-desc">スタッフの施術負担を増やさずに、選ばれる理由・稼働効率・再来のきっかけを同時に生み出します。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card reveal reveal-d1">
+          <div class="value-top">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="value-num">01</span>
+          </div>
+          <span class="value-tag">差別化・単価向上</span>
+          <h3>値引き競争を避けたい</h3>
+          <p>体験が目に見えるメニューで、価格以外の選ばれる理由を作ります。既存メニューとのセット提案にも好相性です。</p>
+        </article>
+        <article class="value-card reveal reveal-d2">
+          <div class="value-top">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <span class="value-num">02</span>
+          </div>
+          <span class="value-tag">生産性アップ</span>
+          <h3>待ち時間を売上にしたい</h3>
+          <p>足浴中の30分間は手技不要。スタッフが別のお客様の対応や会計・カウンセリングを進められ、時間あたりの売上を高めます。</p>
+        </article>
+        <article class="value-card reveal reveal-d3">
+          <div class="value-top">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+            </div>
+            <span class="value-num">03</span>
+          </div>
+          <span class="value-tag">リピート・紹介促進</span>
+          <h3>再来のきっかけが欲しい</h3>
+          <p>体験が自然な会話のフックになり、押し売り感なく回数券や次回予約、ご紹介カードのご案内につなげられます。</p>
+        </article>
+      </div>
     </div>
-    <div class="res" aria-live="polite">
-      <p class="s">推定回収期間</p><p class="big" id="months"></p>
-      <dl><div><dt>月の粗利</dt><dd id="profit"></dd></div><div><dt>回収に必要な回数</dt><dd id="times"></dd></div><div><dt>1年後の累計（本体代を引いた額）</dt><dd id="year"></dd></div><div><dt>1日の回数（月25日営業）</dt><dd id="daily"></dd></div></dl>
-      <p class="s">12か月の累計粗利（濃い色は回収後）</p><div id="bars"></div>
-      <p class="s">試算は目安で、売上を保証するものではありません。家賃・広告費・リース手数料は含みません。</p>
+  </section>
+
+  <!-- 収支シミュレーター -->
+  <section class="section section-tint" id="sim">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">ROI Simulator</div>
+        <h2 class="section-title"><span class="ib">何か月で回収できるか、</span><span class="ib">貴店の数字で試算</span></h2>
+        <p class="section-desc">施術単価・原価・月の稼働回数をスライダーで調整すると、回収期間と12か月の累計粗利推移をリアルタイムで算出します。</p>
+      </div>
+
+      <div class="sim-wrap reveal">
+        <div class="sim-controls">
+          <div class="sim-block-label">Step 1 — 導入仕様を選択</div>
+          <div class="plan-switch" role="group" aria-label="仕様の選択">
+            <button type="button" aria-pressed="true" data-cost="642400">
+              <strong>サロン仕様</strong>
+              <span>642,400円（税込）</span>
+            </button>
+            <button type="button" aria-pressed="false" data-cost="602800">
+              <strong>個人仕様</strong>
+              <span>602,800円（税込）</span>
+            </button>
+          </div>
+
+          <div class="sim-block-label">Step 2 — 貴店の想定条件を設定</div>
+          <div class="presets">
+            <span class="presets-label">モデルケース：</span>
+            <button type="button" class="preset-btn" data-preset="3500,500,20">スモール（月20回）</button>
+            <button type="button" class="preset-btn active" data-preset="4000,500,40">標準サロン（月40回）</button>
+            <button type="button" class="preset-btn" data-preset="4500,500,80">繁盛店（月80回）</button>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-head">
+              <label for="price">1回の施術単価</label>
+              <output class="slider-val" id="vPrice" for="price"></output>
+            </div>
+            <input class="range-input" id="price" type="range" min="3000" max="5500" step="100" value="4000">
+            <div class="range-scale"><span>3,000円</span><span>4,250円</span><span>5,500円</span></div>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-head">
+              <label for="cost">1回の原価</label>
+              <output class="slider-val" id="vCost" for="cost"></output>
+            </div>
+            <input class="range-input" id="cost" type="range" min="350" max="800" step="10" value="500">
+            <div class="range-scale"><span>350円</span><span>580円</span><span>800円</span></div>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-head">
+              <label for="count">月の施術回数</label>
+              <output class="slider-val" id="vCount" for="count"></output>
+            </div>
+            <input class="range-input" id="count" type="range" min="10" max="120" step="5" value="40">
+            <div class="range-scale"><span>10回</span><span>65回</span><span>120回</span></div>
+          </div>
+
+          <p class="note-text">※ 原価には電極・塩・水道光熱費・人件費を含めて設定してください。価格は税込です。</p>
+        </div>
+
+        <div class="sim-result" aria-live="polite">
+          <div>
+            <div class="res-hero">
+              <div>
+                <p class="res-eyebrow">推定回収期間</p>
+                <p class="res-big" id="months"></p>
+              </div>
+              <span class="res-status" id="resStatus">1年以内に回収見込</span>
+            </div>
+
+            <dl class="kpi-grid">
+              <div class="kpi-card">
+                <dt>月の粗利</dt>
+                <dd id="profit"></dd>
+              </div>
+              <div class="kpi-card">
+                <dt>回収に必要な回数</dt>
+                <dd id="times"></dd>
+              </div>
+              <div class="kpi-card highlight">
+                <dt>1年後の累計（本体代を引いた額）</dt>
+                <dd id="year"></dd>
+              </div>
+              <div class="kpi-card">
+                <dt>1日の回数（月25日営業）</dt>
+                <dd id="daily"></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div>
+            <div class="chart-box">
+              <div class="chart-header">
+                <span>12か月の累計粗利推移</span>
+                <div class="chart-legend">
+                  <span class="legend-item"><i class="legend-dot pre"></i>回収中</span>
+                  <span class="legend-item"><i class="legend-dot post"></i>回収後（黒字）</span>
+                </div>
+              </div>
+              <div class="chart-stage">
+                <div class="bep-line" id="bepLine"><span class="bep-tag" id="bepTag">本体価格ライン</span></div>
+                <div class="bars" id="bars"></div>
+              </div>
+              <div class="chart-months" aria-hidden="true">
+                <span>1M</span><span>2M</span><span>3M</span><span>4M</span><span>5M</span><span>6M</span>
+                <span>7M</span><span>8M</span><span>9M</span><span>10M</span><span>11M</span><span>12M</span>
+              </div>
+            </div>
+            <p class="note-text">※ 試算は目安で、売上を保証するものではありません。家賃・広告費・リース手数料は含みません。</p>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="scenes">
-  <h2>業態ごとの活用例</h2>
-  <div class="strip">
-    <article class="box shot"><img src="https://github.com/user-attachments/assets/59c69b1b-409f-4ea5-879f-53fe6c7bde4f" alt="エステサロン"><div><h3>エステサロン</h3><p>ボディ施術の前に30分の足浴を組み込み、セットメニューに。</p></div></article>
-    <article class="box shot"><img src="https://github.com/user-attachments/assets/fbe90a73-592d-49c4-92f1-451bcb264105" alt="リラクゼーションサロン"><div><h3>リラクゼーション</h3><p>湯の色の変化が会話のきっかけに。紹介カードと合わせて案内。</p></div></article>
-    <article class="box shot"><img src="https://github.com/user-attachments/assets/30d7c00e-a3ed-4d8c-a8ca-5fb83a41047b" alt="整体院・治療院"><div><h3>整体院・治療院</h3><p>足浴の間に問診や経過確認を行い、時間を有効に。</p></div></article>
-  </div>
-</section>
-
-<section id="info">
-  <h2>導入前に知っておきたいこと</h2>
-  <div class="tabs"><button type="button" aria-pressed="true" data-tab="p1">3つの経営課題</button><button type="button" aria-pressed="false" data-tab="p2">施術の流れ</button><button type="button" aria-pressed="false" data-tab="p3">よくある質問</button></div>
-  <div class="box">
-    <div id="p1" class="three pane"><div><h3>値引き競争を避けたい</h3><p>体験が目に見えるメニューで、価格以外の選ぶ理由を作ります。</p></div><div><h3>待ち時間を売上にしたい</h3><p>足浴中はスタッフが別の業務に対応できます。</p></div><div><h3>再来のきっかけが欲しい</h3><p>体験を話題に、回数券や次回予約を案内できます。</p></div></div>
-    <div id="p2" class="three pane" hidden><div><h3>1. 準備（3〜5分）</h3><p>4〜6Lの湯と塩を入れ、電極をセットします。</p></div><div><h3>2. 足浴（30分）</h3><p>お客様は座って待つだけ。その間に会計やカウンセリングができます。</p></div><div><h3>3. 片付け（5〜7分）</h3><p>排水、水洗い、乾燥をして、次回をご案内します。</p></div></div>
-    <div id="p3" class="pane" hidden>
-      <details open><summary>なぜ湯の色が変わるのですか？</summary><p>主な理由は、電気分解で電極の金属が溶け出し、酸化するためです。足を入れなくても色は変わります。体の老廃物や毒素が出たことを示すものではなく、健康状態の判断にも使えません。本機は医療機器ではありません。</p></details>
-      <details><summary>電極はどのくらいで交換しますか？</summary><p>目安は100〜180回です。交換用は1本39,600円（税込）です。</p></details>
-      <details><summary>設置に必要なものは？</summary><p>100V電源、給排水できる環境、畳1〜1.5帖ほどのスペースです。</p></details>
-      <details><summary>分割払いやリースはできますか？</summary><p>ご相談いただけます（審査があります）。Webでのカード決済は行っていません。</p></details>
-      <details><summary>スタッフの研修は必要ですか？</summary><p>手技は不要です。1日のロールプレイで操作と接客を習得できます。</p></details>
-      <details><summary>故障したときは？</summary><p>1年間の無償修理保証があります。代替機についてもご相談ください。</p></details>
-      <details><summary>体験だけでも申し込めますか？</summary><p>はい。体験や見積もりの後で、導入を判断いただけます。</p></details>
+  <!-- 業態ごとの活用例 -->
+  <section class="section" id="scenes">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Use Cases</div>
+        <h2 class="section-title">業態ごとの活用例</h2>
+        <p class="section-desc">エステ・リラクゼーション・整体院など、それぞれの接客動線に無理なく組み込めます。</p>
+      </div>
+      <div class="scenes-grid">
+        <article class="scene-card reveal reveal-d1">
+          <div class="scene-media">
+            <img src="https://github.com/user-attachments/assets/59c69b1b-409f-4ea5-879f-53fe6c7bde4f" alt="エステサロンでの活用イメージ" loading="lazy">
+            <span class="scene-case">CASE 01</span>
+          </div>
+          <div class="scene-body">
+            <span class="scene-pill">セット単価アップ</span>
+            <h3>エステサロン</h3>
+            <p>ボディ施術の前に30分の足浴を組み込み、セットメニューに。満足度と客単価を自然に引き上げます。</p>
+          </div>
+        </article>
+        <article class="scene-card reveal reveal-d2">
+          <div class="scene-media">
+            <img src="https://github.com/user-attachments/assets/fbe90a73-592d-49c4-92f1-451bcb264105" alt="リラクゼーションサロンでの活用イメージ" loading="lazy">
+            <span class="scene-case">CASE 02</span>
+          </div>
+          <div class="scene-body">
+            <span class="scene-pill">会話・ご紹介のきっかけ</span>
+            <h3>リラクゼーション</h3>
+            <p>湯の色の変化が会話のきっかけに。体験後の余韻を活かして、紹介カードや次回予約と合わせてご案内できます。</p>
+          </div>
+        </article>
+        <article class="scene-card reveal reveal-d3">
+          <div class="scene-media">
+            <img src="https://github.com/user-attachments/assets/30d7c00e-a3ed-4d8c-a8ca-5fb83a41047b" alt="整体院・治療院での活用イメージ" loading="lazy">
+            <span class="scene-case">CASE 03</span>
+          </div>
+          <div class="scene-body">
+            <span class="scene-pill">問診時間の有効活用</span>
+            <h3>整体院・治療院</h3>
+            <p>足浴の間に問診や経過確認を行い、限られた時間を有効に活用。待合スペースの収益化にも貢献します。</p>
+          </div>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="support">
-  <h2>メーカー公式サポート</h2>
-  <div class="box three">
-    <div><img src="https://github.com/user-attachments/assets/18c39241-93b3-4a1f-a0f5-fac361f7804b" alt="経営マニュアル"><h3>経営ノウハウ資料</h3><p>取扱説明書、経営マニュアル、顧客対応マニュアルを進呈します。</p></div>
-    <div><img src="https://github.com/user-attachments/assets/0dc99e7c-2492-408c-92c0-b8158565eeb6" alt="販促ツール"><h3>販促ツール</h3><p>店内POPと説明ファイル（サロン仕様）で、導入後の案内を支えます。</p></div>
-    <div><img src="https://github.com/user-attachments/assets/374fc2f9-03f4-41b3-aef3-f9337b70b332" alt="アフターサポート"><h3>アフターサポート</h3><p>1年間の無償修理保証と、トラブル時の相談窓口があります。</p></div>
-  </div>
-</section>
-
-<section>
-  <h2>メディア放映・掲載実績</h2>
-  <div class="media"><div><b>テレビ東京</b>ワールドビジネスサテライト</div><div><b>日本テレビ</b>おネエ★MANS</div><div><b>TBS</b>恋するハニカミ！</div><div><b>フジテレビ</b>バニラ気分！</div><div><b>SKY PerfecTV</b>日テレG＋おとな館</div><div><b>VoCE</b>美容雑誌掲載</div><div><b>TV大阪</b>マーサ&amp;ハニー</div><div><b>MBS毎日放送</b>#ミスコレ</div></div>
-  <p class="s">過去の掲載実績であり、効果や売上を保証するものではありません。</p>
-</section>
-
-<section id="reserve">
-  <h2>価格・資料請求・体験予約</h2>
-  <div class="two">
-    <div>
-      <div class="box spec"><h3>サロン仕様</h3><strong>642,400円</strong><p class="s">税込（税別584,000円）</p><ul><li>本体（改良型ヒーター）512,000円</li><li>電極2本 72,000円</li><li>販促ツール一式</li></ul><p class="s">内訳は税別。1年保証付き。</p></div>
-      <div class="box spec"><h3>個人仕様</h3><strong>602,800円</strong><p class="s">税込（税別548,000円）</p><ul><li>本体（改良型ヒーター）512,000円</li><li>電極1本 36,000円</li></ul><p class="s">内訳は税別。1年保証付き。</p></div>
-      <p>お電話：<a href="tel:0120-977-801">0120-977-801</a>（平日9〜17時）<br><a href="https://line.me/ti/p/HL4WuSjHwA" data-cta="line">公式LINEで相談する</a></p>
+  <!-- 施術の流れ -->
+  <section class="section section-tint" id="flow">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Operation Flow</div>
+        <h2 class="section-title"><span class="ib">手技不要。</span><span class="ib">シンプル3ステップの施術フロー</span></h2>
+        <p class="section-desc">特別な資格や長期間の研修は不要。1日のロールプレイで、どのスタッフでも同じ品質で提供できます。</p>
+      </div>
+      <div class="flow-box reveal">
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="step-circle"><span>STEP</span><strong>01</strong></div>
+            <span class="step-time">約 3〜5分</span>
+            <h3>準備</h3>
+            <p>4〜6Lの湯と塩を入れ、電極をセットします。どなたでも迷わず短時間で準備できます。</p>
+          </div>
+          <div class="flow-step is-main">
+            <div class="step-circle"><span>STEP</span><strong>02</strong></div>
+            <span class="step-time">30分（手技不要）</span>
+            <h3>足浴</h3>
+            <p>お客様は座って待つだけ。その間に会計・カウンセリング・別業務などを並行して進められます。</p>
+          </div>
+          <div class="flow-step">
+            <div class="step-circle"><span>STEP</span><strong>03</strong></div>
+            <span class="step-time">約 5〜7分</span>
+            <h3>片付け・次回案内</h3>
+            <p>排水、水洗い、乾燥をして完了。体験の感想を伺いながら、スムーズに次回をご案内します。</p>
+          </div>
+        </div>
+        <div class="time-bar-wrap">
+          <div class="time-bar-head">
+            <span>1枠あたりの時間配分イメージ（計 約40分）</span>
+            <strong>スタッフの実働は前後わずか約10分</strong>
+          </div>
+          <div class="time-bar" role="img" aria-label="準備3〜5分、足浴30分はスタッフ別業務可能、片付け5〜7分">
+            <div class="tb-prep">準備</div>
+            <div class="tb-bath">足浴 30分（別業務・カウンセリング可）</div>
+            <div class="tb-clean">片付け</div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="box" id="form">
-      <p>無料の資料請求・体験予約はこちら。<a href="https://docs.google.com/forms/d/e/1FAIpQLSd5_v4oBus47OHPkvdEqTovSrhM-NyR2Lx6-v5TfNu7qC2-kA/viewform" target="_blank" rel="noopener" data-cta="form_open">フォームを別画面で開く</a></p>
-      <iframe loading="lazy" title="資料請求・体験予約フォーム" src="https://docs.google.com/forms/d/e/1FAIpQLSd5_v4oBus47OHPkvdEqTovSrhM-NyR2Lx6-v5TfNu7qC2-kA/viewform?embedded=true"></iframe>
+  </section>
+
+  <!-- メーカー公式サポート -->
+  <section class="section" id="support">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Official Support</div>
+        <h2 class="section-title">導入後も安心のメーカー公式サポート</h2>
+        <p class="section-desc">機器の納品だけで終わらせません。メニュー化・店頭訴求・メンテナンスまで一気通貫で伴走します。</p>
+      </div>
+      <div class="support-grid">
+        <article class="support-card reveal reveal-d1">
+          <div class="support-stage">
+            <img src="https://github.com/user-attachments/assets/18c39241-93b3-4a1f-a0f5-fac361f7804b" alt="経営マニュアル" loading="lazy">
+          </div>
+          <h3>経営ノウハウ資料</h3>
+          <p>取扱説明書、経営マニュアル、顧客対応マニュアルを進呈。現場へのスムーズな定着を支援します。</p>
+        </article>
+        <article class="support-card reveal reveal-d2">
+          <div class="support-stage">
+            <img src="https://github.com/user-attachments/assets/0dc99e7c-2492-408c-92c0-b8158565eeb6" alt="販促ツール" loading="lazy">
+          </div>
+          <h3>販促ツール一式</h3>
+          <p>店内POPと説明ファイル（サロン仕様）で、導入直後からお客様へわかりやすく魅力をお伝えいただけます。</p>
+        </article>
+        <article class="support-card reveal reveal-d3">
+          <div class="support-stage">
+            <img src="https://github.com/user-attachments/assets/374fc2f9-03f4-41b3-aef3-f9337b70b332" alt="アフターサポート" loading="lazy">
+          </div>
+          <h3>アフターサポート</h3>
+          <p>1年間の無償修理保証と、トラブル時の専用相談窓口をご用意。代替機についてもご相談いただけます。</p>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- メディア放映・掲載実績 -->
+  <section class="section section-tint" id="media">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Media Coverage</div>
+        <h2 class="section-title">メディア放映・掲載実績</h2>
+        <p class="section-desc">テレビ番組や美容誌など、多数のメディアで紹介されてきました。</p>
+      </div>
+      <div class="media-grid reveal">
+        <div class="media-item"><div class="media-station">テレビ東京</div><div class="media-prog">ワールドビジネスサテライト</div></div>
+        <div class="media-item"><div class="media-station">日本テレビ</div><div class="media-prog">おネエ★MANS</div></div>
+        <div class="media-item"><div class="media-station">TBS</div><div class="media-prog">恋するハニカミ！</div></div>
+        <div class="media-item"><div class="media-station">フジテレビ</div><div class="media-prog">バニラ気分！</div></div>
+        <div class="media-item"><div class="media-station">SKY PerfecTV</div><div class="media-prog">日テレG＋おとな館</div></div>
+        <div class="media-item"><div class="media-station">VoCE</div><div class="media-prog">美容雑誌掲載</div></div>
+        <div class="media-item"><div class="media-station">TV大阪</div><div class="media-prog">マーサ&amp;ハニー</div></div>
+        <div class="media-item"><div class="media-station">MBS毎日放送</div><div class="media-prog">#ミスコレ</div></div>
+      </div>
+      <p class="media-note">※ 過去の掲載実績であり、効果や売上を保証するものではありません。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2 class="section-title">導入前によくいただくご質問</h2>
+        <p class="section-desc">仕組み・ランニングコスト・設置条件・保証など、ご検討前に知っておきたいポイントをまとめました。</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>なぜ湯の色が変わるのですか？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">
+            <span class="faq-notice">ご導入前の大切なご案内</span><br>
+            主な理由は、電気分解で電極の金属が溶け出し、酸化するためです。足を入れなくても色は変わります。体の老廃物や毒素が出たことを示すものではなく、健康状態の判断にも使えません。本機は医療機器ではありません。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>電極はどのくらいで交換しますか？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">目安は100〜180回です。交換用は1本39,600円（税込）です。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>設置に必要なものは？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">100V電源、給排水できる環境、畳1〜1.5帖ほどのスペースです。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>分割払いやリースはできますか？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">ご相談いただけます（審査があります）。Webでのカード決済は行っていません。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>スタッフの研修は必要ですか？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">手技は不要です。1日のロールプレイで操作と接客を習得できます。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>故障したときは？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">1年間の無償修理保証があります。代替機についてもご相談ください。</div>
+        </details>
+        <details class="faq-item">
+          <summary><span class="faq-q"><span class="faq-badge">Q</span>体験だけでも申し込めますか？</span><span class="faq-plus" aria-hidden="true"></span></summary>
+          <div class="faq-body">はい。体験や見積もりの後で、導入を判断いただけます。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 価格・資料請求・体験予約 -->
+  <section class="section section-tint" id="reserve">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Pricing &amp; Reservation</div>
+        <h2 class="section-title">価格・資料請求・体験予約</h2>
+        <p class="section-desc">まずは無料の資料請求または体験予約で、実機の使用感と導入プランをご確認ください。</p>
+      </div>
+
+      <div class="reserve-grid">
+        <div class="reveal">
+          <div class="product-showcase">
+            <div class="product-thumb">
+              <img src="https://github.com/user-attachments/assets/79e61367-1d66-446b-9ea1-69fb77bc0b4e" alt="GOD-CLEANER・GOLD 製品イメージ" loading="lazy">
+            </div>
+            <div class="product-meta">
+              <h3>GOD-CLEANER・GOLD</h3>
+              <p>改良型ヒーター搭載モデル。すべての仕様に1年間のメーカー無償修理保証が付帯します。</p>
+            </div>
+          </div>
+
+          <div class="price-card featured">
+            <span class="price-ribbon">店舗導入におすすめ</span>
+            <div class="price-head">
+              <h3>サロン仕様</h3>
+            </div>
+            <div class="price-amount">642,400円<small>税込（税別 584,000円）</small></div>
+            <ul class="price-list">
+              <li>本体（改良型ヒーター） 512,000円</li>
+              <li>電極 2本 72,000円</li>
+              <li>販促ツール一式（店内POP・説明ファイル）</li>
+            </ul>
+            <p class="note-text">※ 内訳は税別表記。1年間の無償修理保証付き。</p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-head">
+              <h3>個人仕様</h3>
+            </div>
+            <div class="price-amount">602,800円<small>税込（税別 548,000円）</small></div>
+            <ul class="price-list">
+              <li>本体（改良型ヒーター） 512,000円</li>
+              <li>電極 1本 36,000円</li>
+            </ul>
+            <p class="note-text">※ 内訳は税別表記。1年間の無償修理保証付き。</p>
+          </div>
+
+          <div class="contact-card">
+            <h4>お電話・LINEでのご相談も承ります</h4>
+            <div class="contact-actions">
+              <a class="contact-tel" href="tel:0120-977-801">
+                <div>
+                  <span style="display:block;font-size:11.5px;opacity:.78">フリーダイヤル</span>
+                  <strong>0120-977-801</strong>
+                </div>
+                <span>平日 9:00〜17:00</span>
+              </a>
+              <a class="btn-line" href="https://line.me/ti/p/HL4WuSjHwA" target="_blank" rel="noopener" data-cta="line">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+                公式LINEで気軽に相談する
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal reveal-d1" id="form">
+          <div class="form-top">
+            <div>
+              <h3>無料の資料請求・体験予約フォーム</h3>
+              <p class="note-text">体験やお見積りの後で、導入をご判断いただけます。</p>
+            </div>
+            <a class="form-ext" href="https://docs.google.com/forms/d/e/1FAIpQLSd5_v4oBus47OHPkvdEqTovSrhM-NyR2Lx6-v5TfNu7qC2-kA/viewform" target="_blank" rel="noopener" data-cta="form_open">
+              別画面で開く
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+          <iframe class="form-frame" loading="lazy" title="資料請求・体験予約フォーム" src="https://docs.google.com/forms/d/e/1FAIpQLSd5_v4oBus47OHPkvdEqTovSrhM-NyR2Lx6-v5TfNu7qC2-kA/viewform?embedded=true"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <p>株式会社マインドフィットネス｜<a href="https://mindf.jp/">会社概要</a></p>
-  <details><summary>プライバシーポリシー</summary><p>当社は、お問い合わせや資料請求の際に、氏名、住所、電話番号、メールアドレスなどをお尋ねすることがあります。収集した個人情報は、回答、資料送付、サービス向上に利用します。法令に基づく場合を除き、同意なく第三者に提供しません。漏洩等を防ぐため、必要かつ適切な安全管理を行います。窓口：0120-977-801</p></details>
-  <p class="s">© 2026 Mind Fitness Co,Ltd.</p>
+<footer class="footer">
+  <div class="footer-brand">GOD-CLEANER・GOLD</div>
+  <p>株式会社マインドフィットネス ｜ <a href="https://mindf.jp/" target="_blank" rel="noopener">会社概要</a></p>
+  <details class="footer-privacy">
+    <summary>プライバシーポリシー</summary>
+    <p>当社は、お問い合わせや資料請求の際に、氏名、住所、電話番号、メールアドレスなどをお尋ねすることがあります。収集した個人情報は、回答、資料送付、サービス向上に利用します。法令に基づく場合を除き、同意なく第三者に提供しません。漏洩等を防ぐため、必要かつ適切な安全管理を行います。窓口：0120-977-801</p>
+  </details>
+  <p class="copyright">© 2026 Mind Fitness Co,Ltd.</p>
 </footer>
-<div class="fix"><a class="pill o" href="#sim">収支を試算</a><a class="pill" href="#form" data-cta="apply">資料請求・体験予約</a></div>
+
+<div class="fix-bar" role="region" aria-label="クイックアクション">
+  <div class="fix-bar-inner">
+    <a class="btn btn-outline" href="#sim">収支を試算する</a>
+    <a class="btn btn-plum" href="#form" data-cta="apply">資料請求・体験予約</a>
+  </div>
+</div>
 
 <script>
-const $=id=>document.getElementById(id), yen=n=>Math.round(n).toLocaleString()+'円';
-let initial=642400;
-function calc(){
-  const p=+$('price').value,v=+$('cost').value,c=+$('count').value;
-  const profit=(p-v)*c, times=Math.ceil(initial/(p-v));
-  $('vPrice').textContent=yen(p);$('vCost').textContent=yen(v);$('vCount').textContent=c+'回';
-  $('months').textContent='約'+(times/c).toFixed(1)+'か月';
-  $('profit').textContent=yen(profit);$('times').textContent=times+'回';
-  $('year').textContent=(profit*12<initial?'−':'＋')+yen(Math.abs(profit*12-initial));
-  $('daily').textContent='約'+(c/25).toFixed(1)+'回';
-  $('bars').innerHTML=Array.from({length:12},(_,i)=>`<i class="${profit*(i+1)>=initial?'on':''}" style="height:${(i+1)/12*100}%" title="${i+1}か月：${yen(profit*(i+1))}"></i>`).join('');
-}
-function press(btn,all){all.forEach(b=>b.setAttribute('aria-pressed',b===btn))}
-const plans=document.querySelectorAll('[data-cost]'),tabs=document.querySelectorAll('[data-tab]');
-plans.forEach(b=>b.onclick=()=>{press(b,plans);initial=+b.dataset.cost;calc()});
-tabs.forEach(b=>b.onclick=()=>{press(b,tabs);document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!==b.dataset.tab)});
-['price','cost','count'].forEach(i=>$(i).oninput=calc);calc();
-document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>{gtag('event','click_'+a.dataset.cta);fbq('trackCustom','click_'+a.dataset.cta)}));
+(() => {
+  const $ = id => document.getElementById(id);
+  const yen = n => Math.round(n).toLocaleString('ja-JP') + '円';
+  let initial = 642400;
+
+  // Header scroll & active nav
+  const header = $('header');
+  const navLinks = [...document.querySelectorAll('.nav a')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+  function onScroll() {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+    const y = window.scrollY + 140;
+    let current = null;
+    for (const sec of sections) {
+      if (sec.offsetTop <= y) current = sec.id;
+    }
+    navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Scroll Reveal
+  const reveals = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => io.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('in'));
+  }
+
+  // Hero Count-up
+  const countEls = document.querySelectorAll('[data-count]');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion) {
+    countEls.forEach(el => {
+      const target = +el.dataset.count;
+      const start = performance.now();
+      const duration = 1200;
+      const tick = now => {
+        const p = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('ja-JP');
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
+  // Range track fill helper
+  function paintRange(input) {
+    const min = +input.min, max = +input.max, val = +input.value;
+    const pct = ((val - min) / (max - min)) * 100;
+    input.style.setProperty('--pct', pct + '%');
+  }
+
+  // Simulator
+  const inputs = ['price', 'cost', 'count'].map(id => $(id));
+  const planBtns = document.querySelectorAll('[data-cost]');
+  const presetBtns = document.querySelectorAll('[data-preset]');
+
+  function calc() {
+    inputs.forEach(paintRange);
+    const p = +$('price').value;
+    const v = +$('cost').value;
+    const c = +$('count').value;
+    const unitProfit = Math.max(p - v, 1);
+    const profit = unitProfit * c;
+    const times = Math.ceil(initial / unitProfit);
+    const months = times / c;
+    const yearNet = profit * 12 - initial;
+
+    $('vPrice').textContent = yen(p);
+    $('vCost').textContent = yen(v);
+    $('vCount').textContent = c + '回';
+    $('months').textContent = '約' + months.toFixed(1) + 'か月';
+    $('profit').textContent = yen(profit);
+    $('times').textContent = times.toLocaleString('ja-JP') + '回';
+    $('year').textContent = (yearNet < 0 ? '−' : '＋') + yen(Math.abs(yearNet));
+    $('daily').textContent = '約' + (c / 25).toFixed(1) + '回';
+
+    const status = $('resStatus');
+    if (months <= 6) {
+      status.textContent = '半年以内の早期回収';
+    } else if (months <= 12) {
+      status.textContent = '1年以内に回収見込';
+    } else {
+      status.textContent = '中長期でじっくり回収';
+    }
+
+    // Chart with accurate break-even reference line
+    const maxVal = Math.max(profit * 12, initial * 1.15);
+    const bepPct = Math.min((initial / maxVal) * 100, 96);
+    $('bepLine').style.bottom = bepPct + '%';
+    $('bepTag').textContent = '本体 ' + Math.round(initial / 10000) + '万円ライン';
+
+    $('bars').innerHTML = Array.from({ length: 12 }, (_, i) => {
+      const cum = profit * (i + 1);
+      const h = Math.max((cum / maxVal) * 100, 3);
+      const reached = cum >= initial;
+      return `<div class="bar-col">
+        <div class="bar-fill ${reached ? 'on' : ''}" style="height:${h.toFixed(1)}%">
+          <span class="bar-tip">${i + 1}か月目：${yen(cum)}</span>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  planBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      planBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      initial = +btn.dataset.cost;
+      calc();
+    });
+  });
+
+  presetBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [p, v, c] = btn.dataset.preset.split(',');
+      $('price').value = p;
+      $('cost').value = v;
+      $('count').value = c;
+      presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+      calc();
+    });
+  });
+
+  inputs.forEach(inp => {
+    inp.addEventListener('input', () => {
+      presetBtns.forEach(b => b.classList.remove('active'));
+      calc();
+    });
+  });
+
+  calc();
+
+  // CTA Analytics Tracking
+  document.querySelectorAll('[data-cta]').forEach(el => {
+    el.addEventListener('click', () => {
+      const evt = 'click_' + el.dataset.cta;
+      if (typeof gtag === 'function') gtag('event', evt);
+      if (typeof fbq === 'function') fbq('trackCustom', evt);
+    });
+  });
+})();
 </script>
 </body>
 </html>
